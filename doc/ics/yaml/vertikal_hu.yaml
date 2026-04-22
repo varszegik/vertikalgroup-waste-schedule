@@ -1,0 +1,20 @@
+---
+title: Vertikál Group
+url: https://ugyfelszolgalat-vertikalgroup.hu
+country: hu
+howto:
+  en: |
+    - Find your city on <https://ugyfelszolgalat-vertikalgroup.hu/lakossagi-ugyfelek>
+    - Look up your city slug in <https://github.com/varszegik/vertikalgroup-waste-schedule/blob/main/cities.json>
+    - Use the raw ICS URL as the `url` parameter, replacing `{slug}` with your city slug and `{year}` with the current year:
+      `https://raw.githubusercontent.com/varszegik/vertikalgroup-waste-schedule/main/schedules/{year}/{slug}.ics`
+  hu: |
+    - Keresd meg a városod a <https://ugyfelszolgalat-vertikalgroup.hu/lakossagi-ugyfelek> oldalon
+    - A városod azonosítóját (slug) megtalálod itt: <https://github.com/varszegik/vertikalgroup-waste-schedule/blob/main/cities.json>
+    - Az `url` paraméterként add meg a nyers ICS fájl URL-jét, a `{slug}` helyére a városod azonosítóját, a `{year}` helyére az aktuális évet írva:
+      `https://raw.githubusercontent.com/varszegik/vertikalgroup-waste-schedule/main/schedules/{year}/{slug}.ics`
+test_cases:
+  Veresegyház:
+    url: https://raw.githubusercontent.com/varszegik/vertikalgroup-waste-schedule/main/schedules/2026/veresegyhaz.ics
+  Acsa, Acsaújlak:
+    url: https://raw.githubusercontent.com/varszegik/vertikalgroup-waste-schedule/main/schedules/2026/acsa-acsaujlak.ics

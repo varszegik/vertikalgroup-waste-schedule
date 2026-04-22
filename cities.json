@@ -1,0 +1,912 @@
+{
+  "2026": {
+    "Acsa, Acsaújlak": {
+      "slug": "acsa-acsaujlak",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2683_acsa_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Adony": {
+      "slug": "adony",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2457_adony_hulladeknaptar2026_jav.pdf"
+    },
+    "Alsónána": {
+      "slug": "alsonana",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7147_alsonana_hulladeknaptar2026_jav.pdf"
+    },
+    "Alsónyék": {
+      "slug": "alsonyek",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7148_alsonyek_hulladeknaptar2026_jav.pdf"
+    },
+    "Alsópetény": {
+      "slug": "alsopeteny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2617_alsopeteny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Annavölgy": {
+      "slug": "annavolgy",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2529_annavolgy_hulladeknaptar_2026_jav.pdf"
+    },
+    "Aszód": {
+      "slug": "aszod",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2170_aszod_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Bajna": {
+      "slug": "bajna",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2525_bajna_hulladeknaptar_2026_jav.pdf"
+    },
+    "Balassagyarmat": {
+      "slug": "balassagyarmat",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2660_balassagyarmat_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Bánk": {
+      "slug": "bank",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2653_bank_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Báta": {
+      "slug": "bata",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7149_bata_hulladeknaptar2026_jav.pdf"
+    },
+    "Bátaapáti": {
+      "slug": "bataapati",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7164_bataapati_hulladeknaptar2026_jav.pdf"
+    },
+    "Bátaszék": {
+      "slug": "bataszek",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7140_bataszek_hulladeknaptar2026_jav.pdf"
+    },
+    "Becske": {
+      "slug": "becske",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2693_becske_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Belecska": {
+      "slug": "belecska",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7061_belecska_hulladeknaptar2026.pdf"
+    },
+    "Beloiannisz": {
+      "slug": "beloiannisz",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2455_beloiannisz_hulladeknaptar2026_jav.pdf"
+    },
+    "Bercel": {
+      "slug": "bercel",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2687_bercel_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Berkenye": {
+      "slug": "berkenye",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2641_berkenye_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Bernecebaráti": {
+      "slug": "bernecebarati",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2639_bernecebarati_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Besnyő": {
+      "slug": "besnyo",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2456_besnyo_hulladeknaptar2026_jav.pdf"
+    },
+    "Bikács": {
+      "slug": "bikacs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/-7043_bikacs_hulladeknaptar2026_jav.pdf"
+    },
+    "Bogyiszló": {
+      "slug": "bogyiszlo",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7132_bogyiszlo_hulladeknaptar2026_jav.pdf"
+    },
+    "Bölcske": {
+      "slug": "bolcske",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7025_bolcske_hulladeknaptar2026_jav.pdf"
+    },
+    "Borsosberény": {
+      "slug": "borsosbereny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2644_borsosbereny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Cikó": {
+      "slug": "ciko",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7161_ciko_hulladeknaptar2026_jav.pdf"
+    },
+    "Cserháthaláp": {
+      "slug": "cserhathalap",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2694_cserhathalap_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Cserhátsurány": {
+      "slug": "cserhatsurany",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2676_cserhatsurany_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Csesztve": {
+      "slug": "csesztve",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2678_csesztve_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Csitár": {
+      "slug": "csitar",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2673_csitar_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Csobánka": {
+      "slug": "csobanka",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2014_csobanka_hulladeknaptar_2026_jav.pdf"
+    },
+    "Csolnok": {
+      "slug": "csolnok",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2521_csolnok_hulladeknaptar_2026_jav.pdf"
+    },
+    "Csomád": {
+      "slug": "csomad",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2161_csomad_hulladeknaptar2026_jav.pdf"
+    },
+    "Csörög": {
+      "slug": "csorog",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2135_csorog_hulladeknaptar2026_jav.pdf"
+    },
+    "Csővár": {
+      "slug": "csovar",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2615_csovar_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Dág": {
+      "slug": "dag",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2522_dag_hulladeknaptar_2026_jav.pdf"
+    },
+    "Dány": {
+      "slug": "dany",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2118_dany_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Debercsény": {
+      "slug": "debercseny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2694_debercseny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Decs": {
+      "slug": "decs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7144_decs_hulladeknaptar2026_jav.pdf"
+    },
+    "Dég": {
+      "slug": "deg",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8135_deg_hulladeknaptar2026.pdf"
+    },
+    "Dejtár": {
+      "slug": "dejtar",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2649_dejtar_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Diósberény": {
+      "slug": "diosbereny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7072_diosbereny_hulladeknaptar2026.pdf"
+    },
+    "Diósjenő": {
+      "slug": "diosjeno",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2643_diosjeno_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Domony": {
+      "slug": "domony",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2182_domony_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Dorog": {
+      "slug": "dorog",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2510_dorog_hulladeknaptar_2026_jav.pdf"
+    },
+    "Drégelypalánk": {
+      "slug": "dregelypalank",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2646_dregelypalank_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Dunaszekcső": {
+      "slug": "dunaszekcso",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7712_dunaszekcso_hulladeknaptar2026_jav.pdf"
+    },
+    "Dunaszentgyörgy": {
+      "slug": "dunaszentgyorgy",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7135_dunaszentgyorgy_hulladeknaptar2026_jav.pdf"
+    },
+    "Dúzs": {
+      "slug": "duzs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7224_duzs_hulladeknaptar2026.pdf"
+    },
+    "Epöl": {
+      "slug": "epol",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2526_epol_hulladeknaptar_2026_jav.pdf"
+    },
+    "Ercsi": {
+      "slug": "ercsi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2451_ercsi_hulladeknaptar2026_jav.pdf"
+    },
+    "Erdőkertes": {
+      "slug": "erdokertes",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2113_erdokertes_hulladeknaptar2026_jav.pdf"
+    },
+    "Érsekvadkert": {
+      "slug": "ersekvadkert",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2659_ersekvadkert_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Értény": {
+      "slug": "erteny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7093_erteny_hulladeknaptar2026.pdf"
+    },
+    "Fácánkert": {
+      "slug": "facankert",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7136_facankert_hulladeknaptar2026_jav.pdf"
+    },
+    "Fadd": {
+      "slug": "fadd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7133_fadd_hulladeknaptar2026_jav.pdf"
+    },
+    "Farmos": {
+      "slug": "farmos",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2765_farmos_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Felsőnána": {
+      "slug": "felsonana",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7175_felsonana_hulladeknaptar2026_jav.pdf"
+    },
+    "Felsőnyék": {
+      "slug": "felsonyek",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7099_felsonyek_hulladeknaptar2026.pdf"
+    },
+    "Felsőpetény": {
+      "slug": "felsopeteny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2611_felsopeteny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Fürged": {
+      "slug": "furged",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7087_furged_hulladeknaptar2026.pdf"
+    },
+    "Galgaguta": {
+      "slug": "galgaguta",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2686_galgaguta_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Galgagyörk": {
+      "slug": "galgagyork",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2681_galgagyork_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Galgamácsa": {
+      "slug": "galgamacsa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2183_galgamacsa_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Gerjen": {
+      "slug": "gerjen",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7134_gerjen_hulladeknaptar2026_jav.pdf"
+    },
+    "Gödöllő": {
+      "slug": "godollo",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2100_godollo_hulladeknaptar2026_jav.pdf"
+    },
+    "Grábóc": {
+      "slug": "graboc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7162_graboc_hulladeknaptar2026_jav.pdf"
+    },
+    "Gyönk": {
+      "slug": "gyonk",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7064_gyonk_hulladeknaptar2026_jav.pdf"
+    },
+    "Györköny": {
+      "slug": "gyorkony",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7045_gyorkony_hulladeknaptar2026_jav.pdf"
+    },
+    "Hantos": {
+      "slug": "hantos",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2434_hantos_hulladeknaptar2026.pdf"
+    },
+    "Harc": {
+      "slug": "harc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7172_harc_hulladeknaptar2026_jav.pdf"
+    },
+    "Herencsény": {
+      "slug": "herencseny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2677_herencseny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Hollókő": {
+      "slug": "holloko",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/3176_holloko_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Hont": {
+      "slug": "hont",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2647_hont_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Horpács": {
+      "slug": "horpacs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2658_horpacs_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Hugyag": {
+      "slug": "hugyag",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2672_hugyag_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Igar": {
+      "slug": "igar",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7015_igar_hulladeknaptar2026.pdf"
+    },
+    "Iklad": {
+      "slug": "iklad",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2181_iklad_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Iliny": {
+      "slug": "iliny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2674_iliny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ipolydamásd": {
+      "slug": "ipolydamasd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2631_ipolydamasd_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ipolyszög": {
+      "slug": "ipolyszog",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2660_ipolyszog_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ipolytölgyes": {
+      "slug": "ipolytolgyes",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2633_ipolytolgyes_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ipolyvece": {
+      "slug": "ipolyvece",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2669_ipolyvece_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Iregszemcse": {
+      "slug": "iregszemcse",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7095_iregszemcse_hulladeknaptar2026.pdf"
+    },
+    "Iváncsa": {
+      "slug": "ivancsa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2454_ivancsa_hulladeknaptar2026_jav.pdf"
+    },
+    "Kajdacs": {
+      "slug": "kajdacs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7051_kajdacs_hulladeknaptar2026_jav.pdf"
+    },
+    "Kalaznó": {
+      "slug": "kalazno",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7194_kalazno_hulladeknaptar2026_jav.pdf"
+    },
+    "Káloz": {
+      "slug": "kaloz",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8124_kaloz_hulladeknaptar2026.pdf"
+    },
+    "Kartal": {
+      "slug": "kartal",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2173_kartal_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Kemence": {
+      "slug": "kemence",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2638_kemence_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Keszeg": {
+      "slug": "keszeg",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2616_keszeg_hulladeknaptar2026_jav.pdf"
+    },
+    "Keszőhidegkút": {
+      "slug": "keszohidegkut",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7062_keszohidegkut_hulladeknaptar2026.pdf"
+    },
+    "Kesztölc": {
+      "slug": "kesztolc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2517_kesztolc_hulladeknaptar_2026_jav.pdf"
+    },
+    "Kétbodony": {
+      "slug": "ketbodony",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2655_ketbodony_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Kéty": {
+      "slug": "kety",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7174_kety_hulladeknaptar2026_jav.pdf"
+    },
+    "Kisecset": {
+      "slug": "kisecset",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2655_kisecset_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Kismaros": {
+      "slug": "kismaros",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2623_kismaros_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Kisnémedi": {
+      "slug": "kisnemedi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2165_kisnemedi_hulladeknaptar2026_jav.pdf"
+    },
+    "Kistormás": {
+      "slug": "kistormas",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/-7068_kistormas_hulladeknaptar2026_jav.pdf"
+    },
+    "Kóka": {
+      "slug": "koka",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2243_koka_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Kölesd": {
+      "slug": "kolesd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7052_kolesd_hulladeknaptar2026_jav.pdf"
+    },
+    "Koppányszántó": {
+      "slug": "koppanyszanto",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7094_koppanyszanto_hulladeknaptar2026.pdf"
+    },
+    "Kosd": {
+      "slug": "kosd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2612_kosd_hulladeknaptar2026_jav.pdf"
+    },
+    "Kóspallag": {
+      "slug": "kospallag",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2625_kospallag_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Lajoskomárom": {
+      "slug": "lajoskomarom",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8136_lajoskomarom_hulladeknaptar_2026.pdf"
+    },
+    "Leányvár": {
+      "slug": "leanyvar",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2518_leanyvar_hulladeknaptar_2026_jav.pdf"
+    },
+    "Legénd": {
+      "slug": "legend",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2619_legend_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Letkés": {
+      "slug": "letkes",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2632_letkes_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Madocsa": {
+      "slug": "madocsa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7026_madocsa_hulladeknaptar2026_jav.pdf"
+    },
+    "Magyarkeszi": {
+      "slug": "magyarkeszi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7098_magyarkeszi_hulladeknaptar2026.pdf"
+    },
+    "Magyarnándor": {
+      "slug": "magyarnandor",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2694_magyarnandor_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Máriahalom": {
+      "slug": "mariahalom",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2527_mariahalom_hulladeknaptar_2026_jav.pdf"
+    },
+    "Márianosztra": {
+      "slug": "marianosztra",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2629_marianosztra_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Mátyásdomb": {
+      "slug": "matyasdomb",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8134_matyasdomb_hulladeknaptar2026.pdf"
+    },
+    "Medina": {
+      "slug": "medina",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/-7057_medina_hulladeknaptar2026_jav.pdf"
+    },
+    "Mezőkomárom": {
+      "slug": "mezokomarom",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8137_mezokomarom_hulladeknaptar2026.pdf"
+    },
+    "Mezőszilas": {
+      "slug": "mezoszilas",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7017_mezoszilas_hulladeknaptar2026.pdf"
+    },
+    "Miszla": {
+      "slug": "miszla",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7065_miszla_hulladeknaptar2026_jav.pdf"
+    },
+    "Mohora": {
+      "slug": "mohora",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2698_mohora_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Mórágy": {
+      "slug": "moragy",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7165_moragy_hulladeknaptar2026_jav.pdf"
+    },
+    "Mucsi": {
+      "slug": "mucsi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7195_mucsi_hulladeknaptar2026_jav.pdf"
+    },
+    "Murga": {
+      "slug": "murga",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7176_murga_hulladeknaptar2026_jav.pdf"
+    },
+    "Nagybörzsöny": {
+      "slug": "nagyborzsony",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2634_nagyborzsony_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nagydorog": {
+      "slug": "nagydorog",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7044_nagydorog_hulladeknaptar2026_jav.pdf"
+    },
+    "Nagykónyi": {
+      "slug": "nagykonyi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7092_nagykonyi_hulladeknaptar2026.pdf"
+    },
+    "Nagylóc": {
+      "slug": "nagyloc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/3175_nagyloc_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nagylók": {
+      "slug": "nagylok",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/2435_nagylok_hulladeknaptar2026.pdf"
+    },
+    "Nagymaros": {
+      "slug": "nagymaros",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2626_nagymaros_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nagyoroszi": {
+      "slug": "nagyoroszi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2645_nagyoroszi_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nagysáp": {
+      "slug": "nagysap",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2524_nagysap_hulladeknaptar_2026_jav.pdf"
+    },
+    "Nagyszékely": {
+      "slug": "nagyszekely",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7085_nagyszekely_hulladeknaptar2026.pdf"
+    },
+    "Nagyszokoly": {
+      "slug": "nagyszokoly",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7097_nagyszokoly_hulladeknaptar2026.pdf"
+    },
+    "Németkér": {
+      "slug": "nemetker",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7039_nemetker_hulladeknaptar2026_jav.pdf"
+    },
+    "Nézsa": {
+      "slug": "nezsa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2618_nezsa_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nógrád": {
+      "slug": "nograd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2642_nograd_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nógrádkövesd": {
+      "slug": "nogradkovesd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2691_nogradkovesd_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nógrádmarcal": {
+      "slug": "nogradmarcal",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2675_nogradmarcal_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nógrádsáp": {
+      "slug": "nogradsap",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2685_nogradsap_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nógrádsipek": {
+      "slug": "nogradsipek",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/3179_nogradsipek_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Nőtincs": {
+      "slug": "notincs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2610_notincs_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Őcsény": {
+      "slug": "ocseny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7143_ocseny_hulladeknaptar2026_jav.pdf"
+    },
+    "Őrbottyán": {
+      "slug": "orbottyan",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2162_orbottyan_hulladeknaptar2026_jav.pdf"
+    },
+    "Őrhalom": {
+      "slug": "orhalom",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2671_orhalom_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ősagárd": {
+      "slug": "osagard",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2610_osagard_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Ozora": {
+      "slug": "ozora",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7086_ozora_hulladeknaptar2026.pdf"
+    },
+    "Paks": {
+      "slug": "paks",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7027_paks_hulladeknaptar2026_jav.pdf"
+    },
+    "Pálfa": {
+      "slug": "palfa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7042_palfa_hulladeknaptar2026_jav.pdf"
+    },
+    "Pári": {
+      "slug": "pari",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7091_pari_hulladeknaptar2026.pdf"
+    },
+    "Patak": {
+      "slug": "patak",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2648_patak_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Patvarc": {
+      "slug": "patvarc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2668_patvarc_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Penc": {
+      "slug": "penc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2614_penc_hulladeknaptar2026_jav.pdf"
+    },
+    "Perőcsény": {
+      "slug": "perocseny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2637_perocseny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Pilisborosjenő": {
+      "slug": "pilisborosjeno",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2097_pilisborosjeno_hulladeknaptar2026_jav.pdf"
+    },
+    "Piliscsév": {
+      "slug": "piliscsev",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2519_piliscsev_hulladeknaptar_2026_jav.pdf"
+    },
+    "Pilisjászfalu": {
+      "slug": "pilisjaszfalu",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2080_pilisjaszfalu_hulladeknaptar_2026_jav.pdf"
+    },
+    "Pilismarót": {
+      "slug": "pilismarot",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2028_pilismarot_hulladeknaptar2026_jav.pdf"
+    },
+    "Pilisszentiván": {
+      "slug": "pilisszentivan",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2084_pilisszentivan_hulladeknaptar2026_jav.pdf"
+    },
+    "Pilisszentkereszt": {
+      "slug": "pilisszentkereszt",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2098_pilisszentkereszt_hulladeknaptar2026_jav.pdf"
+    },
+    "Pincehely": {
+      "slug": "pincehely",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7084_pincehely_hulladeknaptar2026.pdf"
+    },
+    "Pörböly": {
+      "slug": "porboly",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7142_porboly_hulladeknaptar2026_jav.pdf"
+    },
+    "Püspökhatvan": {
+      "slug": "puspokhatvan",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2682_puspokhatvan_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Püspökszilágy": {
+      "slug": "puspokszilagy",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2166_puspokszilagy_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Pusztaberki": {
+      "slug": "pusztaberki",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2658_pusztaberki_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Pusztahencse": {
+      "slug": "pusztahencse",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/6341/7038_pusztahencse_hulladeknaptar2026_jav-2.pdf"
+    },
+    "Rád": {
+      "slug": "rad",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2613_rad_hulladeknaptar2026_jav.pdf"
+    },
+    "Regöly": {
+      "slug": "regoly",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7193_regoly_hulladeknaptar2026.pdf"
+    },
+    "Rétság": {
+      "slug": "retsag",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2651_retsag_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Romhány": {
+      "slug": "romhany",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2654_romhany_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Sáregres": {
+      "slug": "saregres",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7014_saregres_hulladeknaptar2026.pdf"
+    },
+    "Sárisáp": {
+      "slug": "sarisap",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2523_sarisap_hulladeknaptar_2026_jav.pdf"
+    },
+    "Sárkeresztúr": {
+      "slug": "sarkeresztur",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8125_sarkeresztur_hulladeknaptar2026_jav.pdf"
+    },
+    "Sárpilis": {
+      "slug": "sarpilis",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7145_sarpilis_hulladeknaptar2026_jav.pdf"
+    },
+    "Sárszentágota": {
+      "slug": "sarszentagota",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8126_sarszentagota_hulladeknaptar2026_jav.pdf"
+    },
+    "Sárszentlőrinc": {
+      "slug": "sarszentlorinc",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7047_sarszentlorinc_hulladeknaptar2026_jav.pdf"
+    },
+    "Sióagárd": {
+      "slug": "sioagard",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7171_sioagard_hulladeknaptar2026_jav.pdf"
+    },
+    "Szabadhídvég": {
+      "slug": "szabadhidveg",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/8138_szabadhidveg_hulladeknaptar2026.pdf"
+    },
+    "Szada": {
+      "slug": "szada",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2111_szada_hulladeknaptar2026_jav.pdf"
+    },
+    "Szakadát": {
+      "slug": "szakadat",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7071_szakadat_hulladeknaptar2026_jav.pdf"
+    },
+    "Szakály": {
+      "slug": "szakaly",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7192_szakaly_hulladeknaptar2026.pdf"
+    },
+    "Szálka": {
+      "slug": "szalka",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7121_szalka_hulladeknaptar2026_jav.pdf"
+    },
+    "Szanda": {
+      "slug": "szanda",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2697_szanda_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szárazd": {
+      "slug": "szarazd",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7063_szarazd_hulladeknaptar2026.pdf"
+    },
+    "Szátok": {
+      "slug": "szatok",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2656_szatok_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szécsénke": {
+      "slug": "szecsenke",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2692_szecsenke_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szécsény": {
+      "slug": "szecseny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/3170_szecseny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szedres": {
+      "slug": "szedres",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/-7056_szedres_hulladeknaptar2026_jav.pdf"
+    },
+    "Szekszárd": {
+      "slug": "szekszard",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7100_szekszard_hulladeknaptar2026_jav.pdf"
+    },
+    "Szendehely": {
+      "slug": "szendehely",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2640_szendehely_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szente": {
+      "slug": "szente",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2655_szente_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szentlőrinckáta": {
+      "slug": "szentlorinckata",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2255_szentlorinckata_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szentmártonkáta": {
+      "slug": "szentmartonkata",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2254_szentmartonkata_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szob": {
+      "slug": "szob",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2628_szob_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Sződ": {
+      "slug": "szod",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2134_szod_hulladeknaptar2026_jav.pdf"
+    },
+    "Sződliget": {
+      "slug": "szodliget",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2133_szodliget_hulladeknaptar2026_jav.pdf"
+    },
+    "Szokolya": {
+      "slug": "szokolya",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2624_szokolya_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Szügy": {
+      "slug": "szugy",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2699_szugy_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tamási": {
+      "slug": "tamasi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7090_tamasi_hulladeknaptar2026.pdf"
+    },
+    "Tápiógyörgye": {
+      "slug": "tapiogyorgye",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2767_tapiogyorgye_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tápiószecső": {
+      "slug": "tapioszecso",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2251_tapioszecso_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tengelic": {
+      "slug": "tengelic",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/-7054_tengelic_hulladeknaptar2026_jav.pdf"
+    },
+    "Terény": {
+      "slug": "tereny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2696_tereny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tereske": {
+      "slug": "tereske",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2652_tereske_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tésa": {
+      "slug": "tesa",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2636_tesa_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tóalmás": {
+      "slug": "toalmas",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2252_toalmas_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tokod": {
+      "slug": "tokod",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2531_tokod_hulladeknaptar_2026_jav.pdf"
+    },
+    "Tokodaltáró": {
+      "slug": "tokodaltaro",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2532_tokodaltaro_hulladeknaptar_2026_jav.pdf"
+    },
+    "Tolmács": {
+      "slug": "tolmacs",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2657_tolmacs_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Tolna": {
+      "slug": "tolna",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7130_tolna_hulladeknaptar2026_jav.pdf"
+    },
+    "Tolnanémedi": {
+      "slug": "tolnanemedi",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/7083_tolnanemedi_hulladeknaptar2026.pdf"
+    },
+    "Törökbálint": {
+      "slug": "torokbalint",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2045_torokbalint_hulladeknaptar2026_jav.pdf"
+    },
+    "Udvari": {
+      "slug": "udvari",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7066_udvari_hulladeknaptar2026_jav.pdf"
+    },
+    "Úny": {
+      "slug": "uny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2528_uny_hulladeknaptar_2026_jav.pdf"
+    },
+    "Vác": {
+      "slug": "vac",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2600_vac_hulladeknaptar2026_jav.pdf"
+    },
+    "Vácduka": {
+      "slug": "vacduka",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2167_vacduka_hulladeknaptar2026_jav.pdf"
+    },
+    "Vácegres": {
+      "slug": "vacegres",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2184_vacegres_hulladeknaptar2026_jav.pdf"
+    },
+    "Váchartyán": {
+      "slug": "vachartyan",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2164_vachartyan_hulladeknaptar2026_jav.pdf"
+    },
+    "Váckisújfalu": {
+      "slug": "vackisujfalu",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2185_vackisujfalu_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Vácrátót": {
+      "slug": "vacratot",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2163_vacratot_hulladeknaptar2026_jav.pdf"
+    },
+    "Vajta": {
+      "slug": "vajta",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7041_vajta_hulladeknaptar2026.pdf"
+    },
+    "Valkó": {
+      "slug": "valko",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2114_valko_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Vámosmikola": {
+      "slug": "vamosmikola",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2635_vamosmikola_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Várdomb": {
+      "slug": "vardomb",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7146_vardomb_hulladeknaptar2026_jav.pdf"
+    },
+    "Varsád": {
+      "slug": "varsad",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7067_varsad_hulladeknaptar2026_jav.pdf"
+    },
+    "Veresegyház": {
+      "slug": "veresegyhaz",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/BP/2112_veresegyhaz_hulladeknaptar2026_jav.pdf"
+    },
+    "Verőce": {
+      "slug": "veroce",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2621_veroce_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Zebegény": {
+      "slug": "zebegeny",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/EK/2627_zebegeny_hulladeknaptar2026_jav_o1.pdf"
+    },
+    "Zomba": {
+      "slug": "zomba",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/DD/7173_zomba_hulladeknaptar2026_jav.pdf"
+    },
+    "Zsámbék": {
+      "slug": "zsambek",
+      "pdf_url": "https://ugyfelszolgalat-vertikalgroup.hu/images/dokumentumok/hulladeknaptar2026/ED/2072_zsambek_hulladeknaptar_2026_jav.pdf"
+    }
+  }
+}
